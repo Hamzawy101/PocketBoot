@@ -1,0 +1,6 @@
+{
+  "name": "PocketBoot",
+  "description": "Android USB device toolkit, Linux & Windows bootable ISO/IMG flasher, and rooted USB gadget drive emulator with granular hardware permission controls.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

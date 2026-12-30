@@ -1,0 +1,21 @@
+<resources>
+    <string name="app_name">PocketBoot</string>
+    <string name="nav_flasher">Flash</string>
+    <string name="nav_gadget">Boot</string>
+    <string name="nav_access">Setup</string>
+    <string name="notification_channel_flash_name">USB Image Flashing</string>
+    <string name="notification_channel_flash_desc">Live progress and verification status when flashing OS images to USB drives.</string>
+    <string name="notification_channel_iso_progress_name">OS Hunter Downloads</string>
+    <string name="notification_channel_iso_progress_desc">Live speed, ETA, and pause/cancel controls for queued Linux &amp; Android ISO downloads.</string>
+    <string name="notification_channel_iso_alerts_name">OS Hunter Download Results</string>
+    <string name="notification_channel_iso_alerts_desc">Completion, SHA-256 verification, and error alerts for downloaded OS images.</string>
+    <string name="grant_usb_permission">Grant USB Access</string>
+    <string name="permission_granted">Authorized</string>
+    <string name="permission_denied">Approval Required</string>
+    <string name="select_image_button">Select ISO / IMG</string>
+    <string name="start_flash_button">Flash to USB Drive</string>
+    <string name="cancel_flash_button">Abort Flash</string>
+    <string name="rescan_usb_bus">Scan USB Bus</string>
+    <string name="probe_root_gadget">Probe Root &amp; Kernel</string>
+    <string name="unmount_restore_usb">Unmount &amp; Restore USB</string>
+</resources>
